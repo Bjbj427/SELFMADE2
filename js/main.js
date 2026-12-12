@@ -39,6 +39,6 @@ $("co").onclick=()=>{$("items").innerHTML="<li>Checkout isn’t connected yet. P
 $("pv").onclick=()=>$("rail").scrollBy({left:-340,behavior:"smooth"});$("nx").onclick=()=>$("rail").scrollBy({left:340,behavior:"smooth"});
 $("form").onsubmit=e=>{e.preventDefault();$("msg").textContent="You’re on the list. We’ll email you before the next drop.";$("email").value=""};
 const mn=o=>{$("menu").classList.toggle("open",o);$("veil").classList.toggle("open",o);$("menu").setAttribute("aria-hidden",!o)};$("mb").onclick=()=>mn(true);$("mc").onclick=()=>mn(false);document.querySelectorAll(".mn a").forEach(a=>a.addEventListener("click",()=>mn(false)));
-$("sf").onsubmit=e=>{e.preventDefault();Q=$("sq").value.trim().toLowerCase();F="all";if(location.hash!=="#shop")location.hash="shop";shop();route()};
-$("hb").onclick=()=>{F="saved";Q="";if(location.hash!=="#shop")location.hash="shop";shop();route()};
 bag();
+// Hero slideshow
+(function(){const slides=document.querySelectorAll('.strip .hs');let cur=0;slides[0].classList.add('active');setInterval(()=>{slides[cur].classList.remove('active');cur=(cur+1)%slides.length;slides[cur].classList.add('active');},10000);})();
