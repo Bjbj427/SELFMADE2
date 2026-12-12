@@ -41,4 +41,4 @@ $("form").onsubmit=e=>{e.preventDefault();$("msg").textContent="You’re on the 
 const mn=o=>{$("menu").classList.toggle("open",o);$("veil").classList.toggle("open",o);$("menu").setAttribute("aria-hidden",!o)};$("mb").onclick=()=>mn(true);$("mc").onclick=()=>mn(false);document.querySelectorAll(".mn a").forEach(a=>a.addEventListener("click",()=>mn(false)));
 bag();
 // Hero slideshow
-(function(){const slides=document.querySelectorAll('.strip .hs');let cur=0;slides[0].classList.add('active');setInterval(()=>{slides[cur].classList.remove('active');cur=(cur+1)%slides.length;slides[cur].classList.add('active');},10000);})();
+(function(){const slides=document.querySelectorAll('.strip .hs');let cur=0;slides[0].classList.add('active');setInterval(()=>{slides[cur].classList.remove('active');cur=(cur+1)%slides.length;slides[cur].classList.add('active');},7000);})();
